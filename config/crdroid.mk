@@ -60,15 +60,6 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.logd.kernel=true
 endif
 
-# DeviceAsWebcam
-ifeq ($(TARGET_BUILD_DEVICE_AS_WEBCAM), true)
-PRODUCT_PACKAGES += \
-    DeviceAsWebcam
-
-PRODUCT_VENDOR_PROPERTIES += \
-    ro.usb.uvc.enabled=true
-endif
-
 ifeq ($(TARGET_FACE_UNLOCK_SUPPORTED),true)
 PRODUCT_PACKAGES += \
     FaceUnlock
